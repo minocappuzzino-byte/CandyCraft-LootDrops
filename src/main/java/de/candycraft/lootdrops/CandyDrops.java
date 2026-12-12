@@ -169,7 +169,7 @@ public final class CandyDrops extends JavaPlugin {
         }
         boolean force = getConfig().getBoolean("resourcepack.pflicht", true);
         p.addResourcePack(PACK_ID, url, hash,
-                Component.text("CandyCraft LootDrops – Ballon, Kisten & Weihnachtsmann", NamedTextColor.RED), force);
+                                "§cCandyCraft LootDrops §7– Ballon, Kisten & Weihnachtsmann", force);
     }
 
     public World eventWorld() {
